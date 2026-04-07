@@ -1,0 +1,31 @@
+# Compilados
+*. Clases
+
+# Logs
+*. log
+
+# Archivos temporales
+*. tmp
+*. swp
+*. bak
+
+#Carpetas de build
+/build/
+/dist/
+/target/
+/out/
+
+# Dependecias empaquetadas
+*. jar
+*. war 
+*. ear
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb.gradle/
+
+# Sistema operativo
+.DS Store 
+Thumbs.db
